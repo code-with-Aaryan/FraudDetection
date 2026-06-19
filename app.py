@@ -292,7 +292,7 @@ elif page == 'Transaction Explorer':
         df_display[display_cols]
         .head(500)
         .style
-        .applymap(color_tier, subset=['risk_tier'])
+        .map(color_tier, subset=['risk_tier'])
         .format({'fraud_probability': '{:.4f}'})
     )
     st.dataframe(styled, use_container_width=True, height=400)
